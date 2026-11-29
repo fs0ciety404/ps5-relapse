@@ -48,7 +48,7 @@ function getWebKitBase() {
   throw new Error("WebKit base not found");
 }
 
-const AUTO_PAYLOADS = ["ps5upload-13.0.6.elf"];
+const AUTO_PAYLOADS = ["ps5upload-13.0.6.elf", "pldmgr_v0.6.4.elf"];
 
 async function sendPayloadViaChain(name, chain, p) {
   writeLog(`Loading ${name}...`, "info");
